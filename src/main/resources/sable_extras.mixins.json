@@ -1,0 +1,22 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "org.bread_experts_group.sable_extras.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "common.compat.mekanism.MixinRadiationManager",
+    "common.compat.mekanism.MixinTileEntityBasicLaser",
+    "common.compat.simulated.DockingConnectorBlockEntityAccessor",
+    "common.compat.simulated.MixinDockingConnectorBlockEntity",
+    "common.compat.simulated.MixinModBusEvents"
+  ],
+  "client": [
+    "client.compat.mekanism.MixinSoundHandler",
+    "client.compat.mekanism.MixinSparkleAnimation",
+    "client.compat.mekanism.MixinTileEntityMultiblock",
+    "client.compat.mekanism.MixinTileTickableSound"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
